@@ -57,7 +57,10 @@
 		<tags>family,_free,_cat:Kids</tags>
 	</char>
 	<char id="007" name="Moe Szyslak" cc_theme_id="family" thumbnail_url="thumbnails/characters/moe.png" copyable="Y">
-		<tags>family,_free,_cat:Moe's Tavern</tags>
+		<tags>family,_free,_cat:Business Owners</tags>
+	</char>
+	<char id="013" name="Apu Nahasapeemapetilon" cc_theme_id="family" thumbnail_url="thumbnails/characters/apu.png" copyable="Y">
+		<tags>family,_free,_cat:Business Owners</tags>
 	</char>
 	<char id="008" name="Seymour Skinner" cc_theme_id="family" thumbnail_url="thumbnails/characters/principal_skinner.png" copyable="Y">
 		<tags>family,_free,_cat:School Faculty</tags>
