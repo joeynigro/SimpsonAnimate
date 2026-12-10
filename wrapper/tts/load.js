@@ -26,38 +26,72 @@ const processVoice = (voiceName, text) => {
     return new Promise((res, rej) => {
         const voice = voices[voiceName];
         switch (voice.source) {
-        case "polly": { // working
-                var q = new URLSearchParams({
-                        text: text,
-                        voice: voice.arg,
+        case "polly": {
+                const query = new URLSearchParams({
+                    voice: voice.arg,
+                    text: text,
                 }).toString();
-                var req = https.get({
-                    hostname: "gospeech.replit.app",
-                    path: `/service/polly_makemp3?${q}`,
+
+                const request = https.request({
+                    hostname: "streamlabs.com",
+                    path: `/polly/speak?${query}`,
+                    method: "POST",
                     headers: {
-                        "User-Agent": userAgent,
+                        Referer: "https://streamlabs.com",
                     },
-                },
-                        (r) => {
-                    var buffers = [];
-                    r.on("data", (d) => buffers.push(d));
-                    r.on("end", () => res(Buffer.concat(buffers)));
-                    r.on("error", rej);
+                }, (response) => {
+                    const buffers = [];
+
+                    response.on("data", (chunk) => buffers.push(chunk));
+                    response.on("error", rej);
+                    response.on("end", () => {
+                        if (response.statusCode < 200 || response.statusCode >= 300) {
+                            return rej(new Error(`Streamlabs returned HTTP ${response.statusCode}`));
+                        }
+
+                        let json;
+                        try {
+                            json = JSON.parse(Buffer.concat(buffers).toString("utf8"));
+                        } catch (err) {
+                            return rej(new Error(`Invalid Streamlabs response: ${err.message}`));
+                        }
+
+                        if (!json.success) {
+                            return rej(new Error("Streamlabs error: " + json.message));
+                        }
+
+                        if (!json.speak_url) {
+                            return rej(new Error("Streamlabs response is missing speak_url"));
+                        }
+
+                        get(json.speak_url).then(res).catch(rej);
+                    });
                 });
+
+                request.on("error", rej);
+                request.end();
                 break;
             }
         case "vocalware": { // working
                 var[eid, lid, vid] = voice.arg;
+                var cs = md5(`${eid}${lid}${vid}${text}1mp35883747uetivb9tb8108wfj`);
                 var q = new URLSearchParams({
-					eid,
-					lid,
-					vid,
-					txt: text,
+                    EID: voice.arg[0],
+                    LID: voice.arg[1],
+                    VID: voice.arg[2],
+                    TXT: text,
+                    EXT: "mp3",
+                    IS_UTF8: 1,
+                    ACC: 5883747,
+                    cache_flag: 3,
+                    CS: cs,
                 }).toString();
                 var req = https.get({
-                    hostname: "gospeech.replit.app",
-                    path: `/service/oddcast2_makemp3?${q}`,
+                    host: "cache-a.oddcast.com",
+                    path: `/tts/gen.php?${q}`,
                     headers: {
+                        Referer: "https://www.oddcast.com/",
+                        Origin: "https://www.oddcast.com/",
                         "User-Agent": userAgent,
                     },
                 },
