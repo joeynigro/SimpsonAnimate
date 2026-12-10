@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <theme id="custom" name="The Simpsons" cc_theme_id="family">
-	<background id="wall11.swf" name="Uniform" enable="N" default="N" is_premium="N" aid="11452" money="0" sharing="0"/>
-	<compositebg id="cbg_ncc_blank" name="Blank" enable="Y" default="Y" thumb="ncc_blank.jpg" display_order="0" is_premium="N" money="0" sharing="0" aid="11529">
-	<bg id="cbg_ncc_blank_BG10" index="0">
-		<file>custom.wall11.swf</file>
-		<color r="ccColorA">16777215</color>
-	</bg>
-    </compositebg>
 	<prop id="msp_ncc_02cup" name="Beer Pint" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_02cup_ncc_02cup01.swf" enable="Y" is_premium="N" aid="9005" money="0" sharing="0" handstyle="stick">
 		<state id="msp_ncc_02cup_ncc_02cup01.swf" name="full" enable="Y" default="Y"/>
 		<state id="msp_ncc_02cup_ncc_02cup02.swf" name="empty" enable="Y"/>
@@ -58,6 +51,9 @@
 		<tags>family,_free,_cat:Flanders family</tags>
 	</char>
 	<char id="006" name="Milhouse Van Houten" cc_theme_id="family" thumbnail_url="thumbnails/characters/milhouse.png" copyable="Y">
+		<tags>family,_free,_cat:Kids</tags>
+	</char>
+	<char id="012" name="Ralph Wiggum" cc_theme_id="family" thumbnail_url="thumbnails/characters/ralph.png" copyable="Y">
 		<tags>family,_free,_cat:Kids</tags>
 	</char>
 	<char id="007" name="Moe Szyslak" cc_theme_id="family" thumbnail_url="thumbnails/characters/moe.png" copyable="Y">

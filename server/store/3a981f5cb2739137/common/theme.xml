@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <theme id="common" name="Common">
+	<background id="wall11.swf" name="Uniform" enable="N" default="N" is_premium="N" aid="11452" money="0" sharing="0"/>
+	<compositebg id="cbg_ncc_blank" name="Blank" enable="Y" default="Y" thumb="ncc_blank.jpg" display_order="0" is_premium="N" money="0" sharing="0" aid="11529">
+	<bg id="cbg_ncc_blank_BG10" index="0">
+		<file>custom.wall11.swf</file>
+		<color r="ccColorA">16777215</color>
+	</bg>
+    </compositebg>
 	<bubble id="Coming Soon" x="-90" y="-45" w="180" h="90" rotate="0" type="BLANK" enable="Y" is_premium="N" aid="30362" money="0" sharing="0" hasTail="0">
 		<body taily="65" tailx="90" linergb="0" rgb="0xFFFFFF"/>
 		<text rgb="0" font="Coming Soon" size="20" align="center" bold="true" italic="false">Double-click to input text</text>

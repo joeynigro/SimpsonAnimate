@@ -3622,6 +3622,13 @@
 	</component>
 	<component type="hair" id="100" path="100" name="100" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
+			<tag>littleboy</tag>
+			<tag>littlegirl</tag>
+	</component>
+	<component type="hair" id="ralph_wiggum" path="ralph_wiggum" name="ralph_wiggum" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
+		<state id="default" filename="default.swf"/>
+			<tag>littleboy</tag>
+			<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="106" path="106" name="106" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
