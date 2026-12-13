@@ -11,7 +11,7 @@
 			<c_area oc="">ccColorA</c_area>
 		</c_parts>
 	</prop>
-	<prop id="ncc_03donut.swf" name="Donut" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="9005" money="0" sharing="0">
+	<prop id="ncc_03donut.swf" name="Donut" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="9005" money="0" sharing="0">
 		<tag>cat:Food and Drink</tag>
 	</prop>
 	<prop id="ncc_sofa06_front.swf" name="Couch" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="9005" money="0" sharing="0">
