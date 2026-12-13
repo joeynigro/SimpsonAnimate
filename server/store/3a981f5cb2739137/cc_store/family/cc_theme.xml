@@ -217,290 +217,290 @@
 		<choice>0x159C9F</choice>
 	</color>
 	<facial id="head_talk_a" name="Talk neutral A" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="default" />
-		<selection type="eyebrow" state_id="talk" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="talk_a" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="default"/>
+		<selection type="eyebrow" state_id="talk"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="talk_a"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_talk_b" name="Talk neutral B" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="default" />
-		<selection type="eyebrow" state_id="default" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="talk_b" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="default"/>
+		<selection type="eyebrow" state_id="default"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="talk_b"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_talk_angry" name="Talk angry" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="angry" />
-		<selection type="eyebrow" state_id="angry" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="talk_angry" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="angry"/>
+		<selection type="eyebrow" state_id="angry"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="talk_angry"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_talk_happy" name="Talk happy" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="happy" />
-		<selection type="eyebrow" state_id="happy" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="talk_happy" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="happy"/>
+		<selection type="eyebrow" state_id="happy"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="talk_happy"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_talk_sad" name="Talk sad" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="sad" />
-		<selection type="eyebrow" state_id="sad" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="talk_sad" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="sad"/>
+		<selection type="eyebrow" state_id="sad"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="talk_sad"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_happy" name="Happy" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="happy" />
-		<selection type="eyebrow" state_id="happy" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="happy" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="happy"/>
+		<selection type="eyebrow" state_id="happy"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="happy"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_sad" name="Sad" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="sad" />
-		<selection type="eyebrow" state_id="sad" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="sad" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="sad"/>
+		<selection type="eyebrow" state_id="sad"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="sad"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_angry" name="Angry" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="angry" />
-		<selection type="eyebrow" state_id="angry" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="angry" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="angry"/>
+		<selection type="eyebrow" state_id="angry"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="angry"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_neutral" name="Neutral" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="default" />
-		<selection type="eyebrow" state_id="default" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="default" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="default"/>
+		<selection type="eyebrow" state_id="default"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="default"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_laugh" name="Laugh" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="happy" />
-		<selection type="eyebrow" state_id="happy" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="laugh" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="happy"/>
+		<selection type="eyebrow" state_id="happy"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="laugh"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_cry" name="Cry" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="cry" />
-		<selection type="eyebrow" state_id="cry" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="cry" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="cry"/>
+		<selection type="eyebrow" state_id="cry"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="cry"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_shocked" name="Shocked" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="shock" />
-		<selection type="eyebrow" state_id="shock" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="shock" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="shock"/>
+		<selection type="eyebrow" state_id="shock"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="shock"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_surprised" name="Surprised" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="shock" />
-		<selection type="eyebrow" state_id="surprised" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="surprised" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="shock"/>
+		<selection type="eyebrow" state_id="surprised"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="surprised"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_thinking" name="Thinking" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="thinking" />
-		<selection type="eyebrow" state_id="sad" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="default" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="thinking"/>
+		<selection type="eyebrow" state_id="sad"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="default"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_sick" name="Sick" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="sick" />
-		<selection type="eyebrow" state_id="sick" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="sick" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="sick"/>
+		<selection type="eyebrow" state_id="sick"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="sick"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_asleep" name="Asleep" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="asleep" />
-		<selection type="eyebrow" state_id="default" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="default" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="asleep"/>
+		<selection type="eyebrow" state_id="default"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="default"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_yawn" name="Yawn" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="yawn" />
-		<selection type="eyebrow" state_id="yawn" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="yawn" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="yawn"/>
+		<selection type="eyebrow" state_id="yawn"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="yawn"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_chewing" name="Chewing" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="default" />
-		<selection type="eyebrow" state_id="default" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="chewing" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="default"/>
+		<selection type="eyebrow" state_id="default"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="chewing"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_disgusted" name="Disgusted" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="sick" />
-		<selection type="eyebrow" state_id="disgusted" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="sad" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="sick"/>
+		<selection type="eyebrow" state_id="disgusted"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="sad"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_schemeing" name="Schemeing" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="schemeing" />
-		<selection type="eyebrow" state_id="schemeing" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="schemeing" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="schemeing"/>
+		<selection type="eyebrow" state_id="schemeing"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="schemeing"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_talk_cry" name="Talk while crying" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="cry" />
-		<selection type="eyebrow" state_id="sad" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="talk_sad" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="cry"/>
+		<selection type="eyebrow" state_id="sad"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="talk_sad"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<facial id="head_taunt" name="Taunt" enable="Y">
-		<selection type="beard" state_id="default" />
-		<selection type="ear" state_id="default" />
-		<selection type="eye" state_id="angry" />
-		<selection type="eyebrow" state_id="angry" />
-		<selection type="facedecoration" state_id="default" />
-		<selection type="faceshape" state_id="default" />
-		<selection type="glasses" state_id="default" />
-		<selection type="hair" state_id="default" />
-		<selection type="mouth" state_id="taunt" />
-		<selection type="mustache" state_id="default" />
-		<selection type="nose" state_id="default" />
+		<selection type="beard" state_id="default"/>
+		<selection type="ear" state_id="default"/>
+		<selection type="eye" state_id="angry"/>
+		<selection type="eyebrow" state_id="angry"/>
+		<selection type="facedecoration" state_id="default"/>
+		<selection type="faceshape" state_id="default"/>
+		<selection type="glasses" state_id="default"/>
+		<selection type="hair" state_id="default"/>
+		<selection type="mouth" state_id="taunt"/>
+		<selection type="mustache" state_id="default"/>
+		<selection type="nose" state_id="default"/>
 	</facial>
 	<bodyshape id="adam" name="Adam" default_action="stand" default_motion="walk" action_thumb="stand" facial_thumb="head_neutral" thumb_path="thumbnail.swf" enable="Y" tag="male">
 		<default_char xscale='1' yscale='1' hxscale='1' hyscale='1' headdx='0' headdy='0'>
@@ -2899,16 +2899,16 @@
 	</bodyshape>
 	<component type="ear" id="002" path="002" name="002" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="ear" id="003" path="003" name="003" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="ear" id="005" path="005" name="005" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="ear" id="004" path="004" name="004" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -2928,7 +2928,7 @@
 		<state id="sick" filename="sick.swf"/>
 		<state id="thinking" filename="thinking.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="eye" id="002" path="002" name="002" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -2942,7 +2942,7 @@
 		<state id="sick" filename="sick.swf"/>
 		<state id="thinking" filename="thinking.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="eye" id="009" path="009" name="009" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -2956,7 +2956,7 @@
 		<state id="sick" filename="sick.swf"/>
 		<state id="thinking" filename="thinking.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="eye" id="101" path="101" name="101" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -2970,7 +2970,7 @@
 		<state id="sick" filename="sick.swf"/>
 		<state id="thinking" filename="thinking.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="eye" id="102" path="102" name="102" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -2984,7 +2984,7 @@
 		<state id="sick" filename="sick.swf"/>
 		<state id="thinking" filename="thinking.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="eye" id="104" path="104" name="104" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -2998,7 +2998,7 @@
 		<state id="sick" filename="sick.swf"/>
 		<state id="thinking" filename="thinking.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="eyebrow" id="002" path="002" name="002" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -3013,8 +3013,8 @@
 		<state id="surprised" filename="surprised.swf"/>
 		<state id="talk" filename="talk.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="eyebrow" id="003" path="003" name="003" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -3029,28 +3029,28 @@
 		<state id="surprised" filename="surprised.swf"/>
 		<state id="talk" filename="talk.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="faceshape" id="013" path="013" name="013" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="faceshape" id="001" path="001" name="001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="faceshape" id="017" path="017" name="017" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="faceshape" id="018" path="018" name="018" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="faceshape" id="004" path="004" name="004" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3060,23 +3060,23 @@
 	</component>
 	<component type="glasses" id="008" path="008" name="008" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="glasses" id="001" path="001" name="001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="glasses" id="005" path="005" name="005" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="glasses" id="007" path="007" name="007" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="homer_simpson" path="homer_simpson" name="homer_simpson" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3086,37 +3086,37 @@
 	</component>
 	<component type="hair" id="109" path="109" name="109" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="044" path="044" name="044" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="055" path="055" name="055" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="053" path="053" name="053" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="013" path="013" name="013" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="027" path="027" name="027" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="037" path="037" name="037" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="039" path="039" name="039" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="002" path="002" name="002" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3129,58 +3129,58 @@
 	</component>
 	<component type="hair" id="057" path="057" name="057" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="010" path="010" name="010" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="008" path="008" name="008" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="061" path="061" name="061" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="031" path="031" name="031" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="047" path="047" name="047" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="012" path="012" name="012" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="036" path="036" name="036" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="029" path="029" name="029" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="017" path="017" name="017" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="042" path="042" name="042" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="041" path="041" name="041" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="052" path="052" name="052" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="022" path="022" name="022" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3190,24 +3190,24 @@
 	</component>
 	<component type="hair" id="059" path="059" name="059" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="048" path="048" name="048" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="046" path="046" name="046" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="033" path="033" name="033" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="050" path="050" name="050" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="043" path="043" name="043" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3220,68 +3220,68 @@
 	</component>
 	<component type="hair" id="014" path="014" name="014" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="005" path="005" name="005" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="009" path="009" name="009" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="038" path="038" name="038" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="045" path="045" name="045" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="034" path="034" name="034" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="062" path="062" name="062" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="040" path="040" name="040" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="004" path="004" name="004" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="058" path="058" name="058" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="006" path="006" name="006" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="024" path="024" name="024" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="035" path="035" name="035" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="054" path="054" name="054" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="030" path="030" name="030" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="023" path="023" name="023" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="021" path="021" name="021" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3294,37 +3294,37 @@
 	</component>
 	<component type="hair" id="026" path="026" name="026" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="007" path="007" name="007" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="015" path="015" name="015" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="049" path="049" name="049" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="051" path="051" name="051" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="028" path="028" name="028" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="032" path="032" name="032" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="056" path="056" name="056" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="mouth" id="001" path="001" name="001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -3345,8 +3345,8 @@
 		<state id="talk_sad" filename="talk_sad.swf"/>
 		<state id="taunt" filename="taunt.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="mouth" id="002" path="002" name="002" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -3367,8 +3367,8 @@
 		<state id="talk_sad" filename="talk_sad.swf"/>
 		<state id="taunt" filename="taunt.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="mouth" id="003" path="003" name="003" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -3389,8 +3389,8 @@
 		<state id="talk_sad" filename="talk_sad.swf"/>
 		<state id="taunt" filename="taunt.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="mouth" id="101" path="101" name="101" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -3431,8 +3431,8 @@
 		<state id="talk_sad" filename="talk_sad.swf"/>
 		<state id="taunt" filename="taunt.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="mouth" id="103" path="103" name="103" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
@@ -3453,8 +3453,8 @@
 		<state id="talk_sad" filename="talk_sad.swf"/>
 		<state id="taunt" filename="taunt.swf"/>
 		<state id="yawn" filename="yawn.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="mustache" id="002" path="002" name="002" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3476,28 +3476,28 @@
 	</component>
 	<component type="nose" id="009" path="009" name="009" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="nose" id="002" path="002" name="002" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="nose" id="008" path="008" name="008" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="nose" id="003" path="003" name="003" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="nose" id="014" path="014" name="014" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="nose" id="001" path="001" name="001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3519,67 +3519,67 @@
 	</component>
 	<component type="faceshape" id="025" path="025" name="025" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="faceshape" id="037" path="037" name="037" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="glasses" id="010" path="010" name="010" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="084" path="084" name="084" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="070" path="070" name="070" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="081" path="081" name="081" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="080" path="080" name="080" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="064" path="064" name="064" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="079" path="079" name="079" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="075" path="075" name="075" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="072" path="072" name="072" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="078" path="078" name="078" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="068" path="068" name="068" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="088" path="088" name="088" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="067" path="067" name="067" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="086" path="086" name="086" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="065" path="065" name="065" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3592,14 +3592,14 @@
 	</component>
 	<component type="hair" id="087" path="087" name="087" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="085" path="085" name="085" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="063" path="063" name="063" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="083" path="083" name="083" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3609,8 +3609,8 @@
 	</component>
 	<component type="hair" id="071" path="071" name="071" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="073" path="073" name="073" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3620,15 +3620,15 @@
 	</component>
 	<component type="hair" id="082" path="082" name="082" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="077" path="077" name="077" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="089" path="089" name="089" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="092" path="092" name="092" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3641,44 +3641,44 @@
 	</component>
 	<component type="hair" id="100" path="100" name="100" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="ralph_wiggum" path="ralph_wiggum" name="ralph_wiggum" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="106" path="106" name="106" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="107" path="107" name="107" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="016b" path="016b" name="016b" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="hair" id="215" path="215" name="215" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="afro" path="afro" name="afro" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="apu" path="apu" name="apu" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="hair" id="lisa_simpson" path="lisa_simpson" name="lisa_simpson" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="hair" id="rod_flanders" path="rod_flanders" name="rod_flanders" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
+		<tag>littleboy</tag>
 	</component>
 	<component type="mustache" id="010" path="010" name="010" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3709,13 +3709,13 @@
 	</component>
 	<component type="facedecoration" id="008" path="008" name="008" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="001" path="001" name="001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="012" path="012" name="012" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3743,46 +3743,46 @@
 	</component>
 	<component type="facedecoration" id="015" path="015" name="015" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="016" path="016" name="016" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="017" path="017" name="017" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="facedecoration" id="018" path="018" name="018" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="019" path="019" name="019" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="020" path="020" name="020" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="021" path="021" name="021" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="022" path="022" name="022" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="023" path="023" name="023" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="024" path="024" name="024" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3798,8 +3798,8 @@
 	</component>
 	<component type="facedecoration" id="028" path="028" name="028" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="029" path="029" name="029" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3812,45 +3812,45 @@
 	</component>
 	<component type="facedecoration" id="032" path="032" name="032" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="034" path="034" name="034" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="facedecoration" id="035" path="035" name="035" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="036" path="036" name="036" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="037" path="037" name="037" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="038" path="038" name="038" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="039" path="039" name="039" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="040" path="040" name="040" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="facedecoration" id="041" path="041" name="041" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="042" path="042" name="042" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
 	<component type="facedecoration" id="043" path="043" name="043" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="044" path="044" name="044" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3860,7 +3860,7 @@
 	</component>
 	<component type="facedecoration" id="046" path="046" name="046" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littlegirl</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="047" path="047" name="047" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
@@ -3873,8 +3873,8 @@
 	</component>
 	<component type="facedecoration" id="050" path="050" name="050" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
-			<tag>littleboy</tag>
-			<tag>littlegirl</tag>
+		<tag>littleboy</tag>
+		<tag>littlegirl</tag>
 	</component>
 	<component type="facedecoration" id="051" path="051" name="051" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
