@@ -68,7 +68,7 @@
 	<char id="008" name="Seymour Skinner" cc_theme_id="family" thumbnail_url="thumbnails/characters/principal_skinner.png" copyable="Y">
 		<tags>family,_free,_cat:School Faculty</tags>
 	</char>
-	<char id="014" name="Monty Burns" cc_theme_id="family" thumbnail_url="thumbnails/characters/burns.png" copyable="Y">
+	<char id="014" name="Charles Montgomery Burns" cc_theme_id="family" thumbnail_url="thumbnails/characters/burns.png" copyable="Y">
 		<tags>family,_free,_cat:Springfield Nuclear Power Plant</tags>
 	</char>
 	<char id="015" name="Waylon Smithers" cc_theme_id="family" thumbnail_url="thumbnails/characters/smithers.png" copyable="Y">
