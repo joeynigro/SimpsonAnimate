@@ -1,5 +1,5 @@
 {
-	"name": "goanimate-kids",
+	"name": "simpsonanimate",
 	"description": "A Node.js app which communicates with a web server to run the LVM",
 	"license": "MIT",
 	"private": true,
