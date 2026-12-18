@@ -137,7 +137,7 @@ module.exports = async function (req, res, url) {
 						tray: "custom",
 						tlang: "en_US",
 						ut: 60,
-						apiserver: "http://localhost:4343/",
+						apiserver: "/",
 						storePath: STORE_URL + "/<store>",
 						clientThemePath: CLIENT_URL + "/<client_theme>",
 					},
