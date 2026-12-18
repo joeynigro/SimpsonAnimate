@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<cc_theme id="family" studio_theme_id="custom" name="Family Guy" xsi:noNamespaceSchemaLocation="http://alvin.goanimate.org/schema/cc_library_theme.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<cc_theme id="family" studio_theme_id="custom" name="Family Guy" xsi:noNamespaceSchemaLocation="http://alvin.goanimate.org/schema/cc_library_theme.xsd"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<color r="ccSkinColor" oc="0xFFE1C4" component_type="bodyshape" enable="Y">
 		<choice>0xFFFFBA</choice>
 		<choice>0xFFD911</choice>
@@ -3902,11 +3903,6 @@
 	<component type="facedecoration" id="057" path="057" name="057" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
-	<!--
-	<component type="facedecoration" id="058" path="058" name="058" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
-		<state id="default" filename="default.swf"/>
-	</component>
-	-->
 	<component type="facedecoration" id="059" path="059" name="059" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
